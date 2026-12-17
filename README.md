@@ -261,8 +261,8 @@ A CMS for airport digital signage and maps: floors, points of interest and ad ca
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=huynguyen12536&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github&theme=github_dark" />
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=huynguyen12536&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github&theme=default" alt="GitHub stats" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=huynguyen12536&show_icons=true&hide_border=true&count_private=true&rank_icon=github&theme=github_dark" />
+    <img height="165" src="https://github-readme-stats.vercel.app/api?username=huynguyen12536&show_icons=true&hide_border=true&count_private=true&rank_icon=github&theme=default" alt="GitHub stats" />
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=huynguyen12536&layout=compact&langs_count=8&hide_border=true&theme=github_dark" />
